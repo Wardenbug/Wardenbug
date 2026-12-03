@@ -1,29 +1,26 @@
-## Danylo Storozhuk
+## Hey, I'm Danylo
 
-Backend developer with a frontend past. Spent 7 years working across React and
-Angular, then moved to .NET — and haven't looked back.
+I'm a software engineer who's worked on both sides of the stack. I spent
+7 years building frontends with React and Angular, and these days I mostly
+write backend code in C# and .NET.
 
-I work with **ASP.NET Core**, **PostgreSQL**, and patterns like DDD, CQRS, and
-clean architecture. Currently building microservices with Wolverine for messaging,
-focusing on systems that are maintainable and actually make sense to read later.
+Right now that means ASP.NET Core and PostgreSQL, services that talk through
+Wolverine, and DDD and CQRS where they actually help rather than everywhere.
+Whatever layer I'm in, I try to write code that still makes sense six months
+later, to me or to whoever opens it next.
 
-The frontend background turned out to be useful — I think carefully about API
-contracts, know what it's like to consume a badly designed endpoint, and can
-bridge conversations between both sides of the stack.
+Having done both, I tend to think about the whole flow rather than just my
+part of it. I know what a confusing API feels like from the consumer side,
+and I'm usually the one who can translate between frontend and backend people
+when they're talking past each other.
 
----
+### What I work with
 
-### Stack
+**Backend:** `C#` `.NET` `ASP.NET Core` `PostgreSQL` `EF Core` `Dapper`
+`Wolverine` `MassTransit` `Docker`
 
-**Backend**
-`C#` `.NET 10` `ASP.NET Core` `PostgreSQL` `Entity Framework Core`
-`Wolverine` `MassTransit` `Docker` `REST` `CQRS` `DDD` `Dapper`
+**Frontend:** `TypeScript` `React` `Angular` `Redux` `Tailwind CSS`
 
-**Frontend** *(7 years)*
-`TypeScript` `React` `Angular` `Redux` `Tailwind CSS`
+### Say hi
 
----
-
-### Links
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danylo-storozhuk-002104177/)
+You can find me on [LinkedIn](https://www.linkedin.com/in/danylo-storozhuk-002104177/).
